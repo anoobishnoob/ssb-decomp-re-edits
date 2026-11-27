@@ -1,0 +1,19 @@
+{
+  version 0.2.1,
+  defaults {},
+  configurations [
+    {
+      type default,
+      project Makefile,
+      projectTarget ,
+      name Build SSB64 ROM,
+      exe CWindowsSystem32wsl.exe,
+      args [
+        -e,
+        bash,
+        -lc,
+        cd mntcUsersSumayaDocumentsGitHubssb-decomp-re-edits && make -j$(nproc)
+      ]
+    }
+  ]
+}
